@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDataSourceStorage">
+    <option name="dataSources">
+      <list>
+        <State>
+          <option name="id" value="fea3fa1b-3096-4da6-a76e-504806943471" />
+          <option name="name" value="SkyWire.Reporting.Database" />
+          <option name="dbmsName" value="MSSQL" />
+          <option name="urls">
+            <array>
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Orders.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Checks.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Sales.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Discounts.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Gratuities.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/ServiceCharges.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Payments.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Accounts.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Taxes.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/PaymentAccounts.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Events.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Tips.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/NoSales.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/PaymentResponses.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/OrderCustomers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/GiftCards.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Views/UsersAndTerminalsForAllOrderData.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Report.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Tables/RevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Tables/UserRolePermissions.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Tables/UserRoles.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Tables/Users.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Tables/Terminals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Configuration.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Table-valued Functions/CalculateDatesFromDateRangeKey.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Table-valued Functions/SplitString.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Table-valued Functions/SplitStringBy.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Table-valued Functions/GetRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Scalar-valued Functions/HasValues.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Scalar-valued Functions/CheckBusinessDateKey.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportFilterSummary.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportDiscounts.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportPaymentSummary.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportSalesByRevenueType.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportSnapshotSummary.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportTaxes.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportServiceCharges.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportVoids.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportComps.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportFilterTerminals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportFilterSites.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportFilterRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/ClosedCheckReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/ClosedCheckReportPayments.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/CompReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/CompReportGetFilterRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/CompReportGetFilterSites.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/CompReportGetFilterTerminals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/CompReportGetFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DiscountReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DiscountReportGetFilterRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DiscountReportGetFilterSites.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DiscountReportGetFilterTerminals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DiscountReportGetFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/SalesMixReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TaxReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/VoidReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/VoidReportGetFilterRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/VoidReportGetFilterSites.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/VoidReportGetFilterTerminals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/VoidReportGetFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/HourlySalesReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportSplitDetailParameters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipReportFilterSites.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipReportFilterRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipReportFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeReportGetFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeReportGetFilterRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeReportGetFilterSites.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeReportEmployeeSummary.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportOrganizationData.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeAccessReportGetFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReportFilterTerminals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReportFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReportGetFilterRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReportGetFilterSites.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReportPayments.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipPayoutReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipPayoutReportFilterRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipPayoutReportFilterSites.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipPayoutReportFilterTerminals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/ClockedInReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipPayoutReportFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportDateRangeSummary.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferReportFilterRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferReportFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferReportFilterTerminals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferTotalsReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferReportFilterSites.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetConfigurationRevenueCenters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetConfigurationSites.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportSplitDetailParameters.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/PartitionReporting.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DrawerAuditReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DrawerAuditReportFilterTerminals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DrawerAuditReportFilterUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetConfigurationUsers.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetConfigurationTerminals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeAccessReport.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Tables/Intervals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Tables/Links.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Tables/VersionInfo.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Tables/Zones.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/GetZoneId.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/GetZoneAbbreviation.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/LocalToUtc.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/UtcToLocal.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/ConvertZone.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/SwitchZone.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/GetZoneId_Inline.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Stored Procedures/AddLink.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Stored Procedures/AddZone.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Stored Procedures/SetIntervals.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Stored Procedures/SetVersion.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/User Defined Types/IntervalTable.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Security/Timezone.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/dbo/Tables/__MigrationHistory.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Staged/Tables/OpenChecks.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Staged/Tables/OpenCheckPayments.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Staged/Tables/TimePunches.sql" />
+              <option value="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Staged/Staged.sql" />
+            </array>
+          </option>
+          <option name="remarks" value="Database Project" />
+          <option name="outPath" value="$PROJECT_DIR$/SkyWire.Reporting.Database" />
+          <option name="codeStyleName" value="Visual Studio Database Project" />
+          <option name="outLayout" value="File per object by schema.groovy" />
+          <option name="scriptOptions">
+            <map>
+              <entry key="ConstraintContext" value="CONSTRAINT_IN_TABLE" />
+              <entry key="MsVsDdlCompatibility" value="1" />
+              <entry key="QualifyWithSchema" value="ALWAYS" />
+              <entry key="Reformat" value="1" />
+              <entry key="UseSemicolon" value="1" />
+            </map>
+          </option>
+        </State>
+      </list>
+    </option>
+  </component>
+</project>

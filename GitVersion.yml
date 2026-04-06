@@ -1,0 +1,34 @@
+assembly-versioning-scheme: MajorMinorPatchTag
+assembly-informational-format: '{SemVer}+{FullBuildMetaData}'
+mode: ContinuousDelivery
+next-version: 0.1.0
+branches:
+  master: {}
+  release:
+    regex: releases?[/-]
+    mode: ContinuousDeployment
+    tag: rc
+  develop:
+    regex: dev(elop)?(ment)?$
+    mode: ContinuousDelivery
+    tag: pre
+  feature:
+    regex: features?[/-]
+    mode: ContinuousDelivery
+    tag: beta
+  hotfix:
+    regex: hotfix(es)?[/-]
+    mode: ContinuousDelivery
+    tag: beta
+  bug:
+    regex: bug(s)?[/-]
+    mode: ContinuousDelivery
+    tag: beta
+    increment: Patch
+    prevent-increment-of-merged-branch-version: false
+    track-merge-target: false
+    tracks-release-branches: false
+    is-release-branch: false
+    source-branches: ['master', 'develop']
+ignore:
+  sha: []

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Configuration.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Tables/RevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Tables/Terminals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Tables/UserRolePermissions.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Tables/UserRoles.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Configuration/Tables/Users.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Scalar-valued Functions/CheckBusinessDateKey.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Scalar-valued Functions/HasValues.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Table-valued Functions/CalculateDatesFromDateRangeKey.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Table-valued Functions/GetRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Table-valued Functions/SplitString.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Functions/Table-valued Functions/SplitStringBy.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/ClockedInReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/ClosedCheckReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/ClosedCheckReportPayments.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/CompReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/CompReportGetFilterRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/CompReportGetFilterSites.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/CompReportGetFilterTerminals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/CompReportGetFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DiscountReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DiscountReportGetFilterRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DiscountReportGetFilterSites.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DiscountReportGetFilterTerminals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DiscountReportGetFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DrawerAuditReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DrawerAuditReportFilterTerminals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/DrawerAuditReportFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeAccessReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeAccessReportGetFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeReportEmployeeSummary.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeReportGetFilterRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeReportGetFilterSites.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/EmployeeReportGetFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetConfigurationRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetConfigurationSites.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetConfigurationTerminals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetConfigurationUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportDateRangeSummary.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportFilterRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportFilterSites.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportFilterSummary.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportFilterTerminals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportOrganizationData.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/GetReportSplitDetailParameters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/HourlySalesReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportComps.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportDiscounts.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportPaymentSummary.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportSalesByRevenueType.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportServiceCharges.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportSnapshotSummary.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportSplitDetailParameters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportTaxes.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/MasterSalesReportVoids.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReportFilterTerminals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReportFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReportGetFilterRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReportGetFilterSites.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/OpenCheckReportPayments.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/PartitionReporting.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/SalesMixReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TaxReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipPayoutReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipPayoutReportFilterRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipPayoutReportFilterSites.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipPayoutReportFilterTerminals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipPayoutReportFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipReportFilterRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipReportFilterSites.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipReportFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferReportFilterRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferReportFilterSites.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferReportFilterTerminals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferReportFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/TipTransferTotalsReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/VoidReport.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/VoidReportGetFilterRevenueCenters.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/VoidReportGetFilterSites.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/VoidReportGetFilterTerminals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Programmability/Stored Procedures/VoidReportGetFilterUsers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Report.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Accounts.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Checks.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Discounts.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Events.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/GiftCards.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Gratuities.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/NoSales.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/OrderCustomers.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Orders.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/PaymentAccounts.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/PaymentResponses.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Payments.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Sales.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/ServiceCharges.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Taxes.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Tables/Tips.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Report/Views/UsersAndTerminalsForAllOrderData.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Script.PostDeployment.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Security/Timezone.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Staged/Staged.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Staged/Tables/OpenCheckPayments.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Staged/Tables/OpenChecks.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Staged/Tables/TimePunches.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/ConvertZone.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/GetZoneAbbreviation.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/GetZoneId.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/GetZoneId_Inline.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/LocalToUtc.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/SwitchZone.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Functions/UtcToLocal.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Stored Procedures/AddLink.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Stored Procedures/AddZone.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Stored Procedures/SetIntervals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Stored Procedures/SetVersion.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Tables/Intervals.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Tables/Links.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Tables/VersionInfo.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/Tables/Zones.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/Timezone/User Defined Types/IntervalTable.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SkyWire.Reporting.Database/dbo/Tables/__MigrationHistory.sql" dialect="TSQL" />
+  </component>
+</project>

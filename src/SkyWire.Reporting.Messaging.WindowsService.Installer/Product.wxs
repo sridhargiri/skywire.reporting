@@ -1,0 +1,168 @@
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="SkyWire Reporting" Manufacturer="SkyWire" UpgradeCode="e248351a-849d-4af2-9499-5415f64544f0" Version="0.1.0" Language="1033">
+    <Package InstallerVersion="300" Compressed="yes"/>
+    <Media Id="1" Cabinet="ReportingService.cab" EmbedCab="yes" />
+    <MajorUpgrade DowngradeErrorMessage="A later version of [ProductName] is already installed. Setup will now exit." />
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFilesFolder">
+        <Directory Id="ROOTDIRECTORY" Name="SkyWire">
+          <Directory Id="INSTALLFOLDER" Name="Reporting" />
+        </Directory>
+      </Directory>
+    </Directory>
+    <DirectoryRef Id="INSTALLFOLDER">
+      <Component Id="$(var.ReportingService.TargetFileName)">
+        <Environment Id="SKYWIRE_REPORTING_KEY" Name="SKYWIRE_REPORTING_KEY" Value="ykV+vAuTd8Z5/tU7ZLO/wtla05+eq2TCeb+qDtz1Af4=" Permanent="yes" Part="last" Action="set" System="yes"></Environment>
+        <File Id="$(var.ReportingService.TargetFileName)" Source="$(var.ReportingService.TargetPath)" KeyPath="yes" />
+        <RemoveFile Id="ALLFILES" Name="*.*" On="both" />
+        <ServiceInstall Id="ServiceInstaller"
+          Type="ownProcess"
+          Name="ReportingService"
+          DisplayName="SkyWire Reporting"
+          Description="SkyWire service to process reporting messages."
+          Start="auto"
+          ErrorControl="normal" />
+        <ServiceControl Id="StartService" Start="install" Stop="both" Remove="uninstall" Name="ReportingService" Wait="yes" />
+      </Component>
+      <Component Id="Autofac.dll">
+        <File Id="Autofac.dll" Source="$(var.ReportingService.TargetDir)\Autofac.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="rabbitmq.ps1">
+        <File Id="rabbitmq.ps1" Source="$(var.ReportingService.TargetDir)\rabbitmq.ps1" KeyPath="yes" />
+      </Component>
+      <Component Id="Automapper.dll">
+        <File Id="Automapper.dll" Source="$(var.ReportingService.TargetDir)\Automapper.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="EntityFramework.dll">
+        <File Id="EntityFramework.dll" Source="$(var.ReportingService.TargetDir)\EntityFramework.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="EntityFramework.SqlServer.dll">
+        <File Id="EntityFramework.SqlServer.dll" Source="$(var.ReportingService.TargetDir)\EntityFramework.SqlServer.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="log4net.dll">
+        <File Id="log4net.dll" Source="$(var.ReportingService.TargetDir)\log4net.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="log4net.config">
+        <File Id="log4net.config" Source="$(var.ReportingService.TargetDir)\log4net.config" KeyPath="yes" />
+      </Component>
+      <Component Id="Microsoft.Diagnostics.Tracing.EventSource.dll">
+        <File Id="Microsoft.Diagnostics.Tracing.EventSource.dll" Source="$(var.ReportingService.TargetDir)\Microsoft.Diagnostics.Tracing.EventSource.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="Microsoft.Management.Infrastructure.dll">
+        <File Id="Microsoft.Management.Infrastructure.dll" Source="$(var.ReportingService.TargetDir)\Microsoft.Management.Infrastructure.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="Newtonsoft.Json.dll">
+        <File Id="Newtonsoft.Json.dll" Source="$(var.ReportingService.TargetDir)\Newtonsoft.Json.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="RabbitMQ.Client.dll">
+        <File Id="RabbitMQ.Client.dll" Source="$(var.ReportingService.TargetDir)\RabbitMQ.Client.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Providers.Core.dll">
+        <File Id="SkyWire.Providers.Core.dll" Source="$(var.ReportingService.TargetDir)\SkyWire.Providers.Core.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Reporting.Common.dll">
+        <File Id="SkyWire.Reporting.Common.dll" Source="$(var.ReportingService.TargetDir)\SkyWire.Reporting.Common.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Reporting.DataAccess.dll">
+        <File Id="SkyWire.Reporting.DataAccess.dll" Source="$(var.ReportingService.TargetDir)\SkyWire.Reporting.DataAccess.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Reporting.dll">
+        <File Id="SkyWire.Reporting.dll" Source="$(var.ReportingService.TargetDir)\SkyWire.Reporting.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Reporting.Infrastructure.dll">
+        <File Id="SkyWire.Reporting.Infrastructure.dll" Source="$(var.ReportingService.TargetDir)\SkyWire.Reporting.Infrastructure.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Reporting.Messaging.dll">
+        <File Id="SkyWire.Reporting.Messaging.dll" Source="$(var.ReportingService.TargetDir)\SkyWire.Reporting.Messaging.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Reporting.Messaging.RabbitMq.dll">
+        <File Id="SkyWire.Reporting.Messaging.RabbitMq.dll" Source="$(var.ReportingService.TargetDir)\SkyWire.Reporting.Messaging.RabbitMq.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Reporting.Messaging.WindowsService.exe.config">
+        <File Id="SkyWire.Reporting.Messaging.WindowsService.exe.config" Source="$(var.ReportingService.TargetDir)\SkyWire.Reporting.Messaging.WindowsService.exe.config" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Reporting.Models.dll">
+        <File Id="SkyWire.Reporting.Models.dll" Source="$(var.ReportingService.TargetDir)\SkyWire.Reporting.Models.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Reporting.Pipelines.dll">
+        <File Id="SkyWire.Reporting.Pipelines.dll" Source="$(var.ReportingService.TargetDir)\SkyWire.Reporting.Pipelines.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="SkyWire.Reporting.Transformations.dll">
+        <File Id="SkyWire.Reporting.Transformations.dll" Source="$(var.ReportingService.TargetDir)\SkyWire.Reporting.Transformations.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="System.Management.Automation.dll">
+        <File Id="System.Management.Automation.dll" Source="$(var.ReportingService.TargetDir)\System.Management.Automation.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="System.ValueTuple.dll">
+        <File Id="System.ValueTuple.dll" Source="$(var.ReportingService.TargetDir)\System.ValueTuple.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="Quartz.dll">
+        <File Id="Quartz.dll" Source="$(var.ReportingService.TargetDir)\Quartz.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="Microsoft.Extensions.Logging.Abstractions.dll">
+        <File Id="Microsoft.Extensions.Logging.Abstractions.dll" Source="$(var.ReportingService.TargetDir)\Microsoft.Extensions.Logging.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="System.Buffers.dll">
+        <File Id="System.Buffers.dll" Source="$(var.ReportingService.TargetDir)\System.Buffers.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="System.Diagnostics.DiagnosticSource.dll">
+        <File Id="System.Diagnostics.DiagnosticSource.dll" Source="$(var.ReportingService.TargetDir)\System.Diagnostics.DiagnosticSource.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="System.Threading.Channels.dll">
+        <File Id="System.Threading.Channels.dll" Source="$(var.ReportingService.TargetDir)\System.Threading.Channels.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="System.Threading.Tasks.Extensions.dll">
+        <File Id="System.System.Threading.Tasks.Extensions.dll" Source="$(var.ReportingService.TargetDir)\System.Threading.Tasks.Extensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="System.Memory.dll">
+        <File Id="System.Memory.dll" Source="$(var.ReportingService.TargetDir)\System.Memory.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="System.Numerics.Vectors.dll">
+        <File Id="System.Numerics.Vectors.dll" Source="$(var.ReportingService.TargetDir)\System.Numerics.Vectors.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="System.Runtime.CompilerServices.Unsafe.dll">
+        <File Id="System.Runtime.CompilerServices.Unsafe.dll" Source="$(var.ReportingService.TargetDir)\System.Runtime.CompilerServices.Unsafe.dll" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+    <Feature Id="MainApplication" Title="Main Application" Level="1">
+      <ComponentRef Id="$(var.ReportingService.TargetFileName)" />
+      <ComponentRef Id="Autofac.dll" />
+      <ComponentRef Id="rabbitmq.ps1" />
+      <ComponentRef Id="Automapper.dll" />
+      <ComponentRef Id="EntityFramework.dll" />
+      <ComponentRef Id="EntityFramework.SqlServer.dll" />
+      <ComponentRef Id="log4net.dll" />
+      <ComponentRef Id="log4net.config" />
+      <ComponentRef Id="Microsoft.Diagnostics.Tracing.EventSource.dll" />
+      <ComponentRef Id="Microsoft.Management.Infrastructure.dll" />
+      <ComponentRef Id="Newtonsoft.Json.dll" />
+      <ComponentRef Id="RabbitMQ.Client.dll" />
+      <ComponentRef Id="SkyWire.Providers.Core.dll" />
+      <ComponentRef Id="SkyWire.Reporting.Common.dll" />
+      <ComponentRef Id="SkyWire.Reporting.DataAccess.dll" />
+      <ComponentRef Id="SkyWire.Reporting.dll" />
+      <ComponentRef Id="SkyWire.Reporting.Infrastructure.dll" />
+      <ComponentRef Id="SkyWire.Reporting.Messaging.dll" />
+      <ComponentRef Id="SkyWire.Reporting.Messaging.RabbitMq.dll" />
+      <ComponentRef Id="SkyWire.Reporting.Messaging.WindowsService.exe.config" />
+      <ComponentRef Id="SkyWire.Reporting.Models.dll" />
+      <ComponentRef Id="SkyWire.Reporting.Pipelines.dll" />
+      <ComponentRef Id="SkyWire.Reporting.Transformations.dll" />
+      <ComponentRef Id="System.Management.Automation.dll" />
+      <ComponentRef Id="System.ValueTuple.dll" />
+      <ComponentRef Id="Quartz.dll" />
+      <ComponentRef Id="Microsoft.Extensions.Logging.Abstractions.dll" />
+      <ComponentRef Id="System.Buffers.dll" />
+      <ComponentRef Id="System.Diagnostics.DiagnosticSource.dll" />
+      <ComponentRef Id="System.Threading.Channels.dll" />
+      <ComponentRef Id="System.Threading.Tasks.Extensions.dll" />
+      <ComponentRef Id="System.Memory.dll" />
+      <ComponentRef Id="System.Numerics.Vectors.dll" />
+      <ComponentRef Id="System.Runtime.CompilerServices.Unsafe.dll" />
+    </Feature>
+    <Icon Id="logo.ico" SourceFile="logo.ico"/>
+    <Property Id="ARPPRODUCTICON" Value="logo.ico" />
+  </Product>
+
+
+</Wix>

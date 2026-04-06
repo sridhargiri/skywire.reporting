@@ -1,0 +1,2 @@
+﻿CREATE SCHEMA [Timezone]
+    AUTHORIZATION [dbo];

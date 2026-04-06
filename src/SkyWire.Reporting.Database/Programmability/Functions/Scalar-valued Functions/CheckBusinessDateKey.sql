@@ -1,0 +1,16 @@
+﻿CREATE FUNCTION [dbo].[CheckBusinessDateKey]
+(
+	@DateRangeKey NVARCHAR(100)
+)
+RETURNS INT
+AS
+BEGIN
+	DECLARE @Key NVARCHAR(100) = UPPER(@DateRangeKey)
+
+	IF(@Key = 'DATE RANGE' OR
+	   @Key = 'PREVIOUS ROLLING DATE RANGE' OR
+	   @Key = 'CURRENT ROLLING DATE RANGE')
+	   RETURN 0;
+
+	RETURN 1;
+END

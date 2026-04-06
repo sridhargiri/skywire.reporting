@@ -1,0 +1,23 @@
+﻿CREATE TABLE [Staged].[TimePunches]
+(
+    [Id] UNIQUEIDENTIFIER NOT NULL PRIMARY KEY DEFAULT NEWID(),
+    [CreatedDateTime] DATETIME2 NOT NULL, 
+    [LocalCreatedDateTime] DATETIME2 NOT NULL, 
+    [BusinessDate] DATE NOT NULL, 
+    [ApplicationId] NVARCHAR(128) NOT NULL,
+    [ApplicationName] NVARCHAR(128) NOT NULL,
+    [EnterpriseObjectId] NVARCHAR(128) NOT NULL,
+    [EnterpriseName] NVARCHAR(128) NOT NULL,
+    [SiteObjectId] NVARCHAR(128) NOT NULL, 
+    [SiteName] NVARCHAR(128) NOT NULL, 
+    [RevenueCenterObjectId] NVARCHAR(128) NOT NULL, 
+    [RevenueCenterName] NVARCHAR(128) NOT NULL, 
+    [TerminalObjectId] NVARCHAR(128) NOT NULL, 
+    [TerminalName] NVARCHAR(128) NOT NULL, 
+    [ObjectId] NVARCHAR(128) NOT NULL, 
+    [UserObjectId] NVARCHAR(128) NOT NULL, 
+    [UserName] NVARCHAR(128) NOT NULL, 
+    [FirstName] NVARCHAR(128) NOT NULL, 
+    [LastName] NVARCHAR(128) NOT NULL, 
+    [Role] NVARCHAR(128) NOT NULL,
+)

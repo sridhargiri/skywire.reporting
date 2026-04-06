@@ -1,0 +1,177 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6AFD6105-40A3-40F2-BAF3-114797639F28}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SkyWire.Reporting.Pipelines</RootNamespace>
+    <AssemblyName>SkyWire.Reporting.Pipelines</AssemblyName>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Autofac, Version=4.9.2.0, Culture=neutral, PublicKeyToken=17863af14b0044da, processorArchitecture=MSIL">
+      <HintPath>..\packages\Autofac.4.9.2\lib\net45\Autofac.dll</HintPath>
+    </Reference>
+    <Reference Include="AutoMapper, Version=7.0.1.0, Culture=neutral, PublicKeyToken=be96cd2c38ef1005, processorArchitecture=MSIL">
+      <HintPath>..\packages\AutoMapper.7.0.1\lib\net45\AutoMapper.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <HintPath>..\packages\log4net.2.0.8\lib\net45-full\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="SkyWire.Providers.Core, Version=1.13.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\SkyWire.Providers.Core.1.13.0\lib\net462\SkyWire.Providers.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net461\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Actions.cs" />
+    <Compile Include="AutofacRegistration.cs" />
+    <Compile Include="DrawerClaimedPipeline.cs" />
+    <Compile Include="ClockedInPipeline.cs" />
+    <Compile Include="ClockedOutPipeline.cs" />
+    <Compile Include="ClosedOrderPipeline.cs" />
+    <Compile Include="DrawerReleasedPipeline.cs" />
+    <Compile Include="NoSalePipeline.cs" />
+    <Compile Include="NoSalePipelineRegistration.cs" />
+    <Compile Include="OrderPipelineRegistration.cs" />
+    <Compile Include="PayInPipeline.cs" />
+    <Compile Include="PayOutPipeline.cs" />
+    <Compile Include="Pos\Mappings\TimePunchProfile.cs" />
+    <Compile Include="Pos\Models\AutoGratuityClone.cs" />
+    <Compile Include="Pos\Models\BuiltInTenderType.cs" />
+    <Compile Include="Pos\Models\CloseType.cs" />
+    <Compile Include="Pos\Models\GiftCardSoldEvent.cs" />
+    <Compile Include="Pos\Models\PriceLevelEvent.cs" />
+    <Compile Include="Pos\Models\DayPartEvent.cs" />
+    <Compile Include="Pos\Models\DiscountEvent.cs" />
+    <Compile Include="Pos\Models\NoSaleEvent.cs" />
+    <Compile Include="Pos\Models\MergeOrderEvent.cs" />
+    <Compile Include="Pos\Models\OrderUserEvent.cs" />
+    <Compile Include="Pos\Models\ProductEvent.cs" />
+    <Compile Include="Pos\Models\Customer.cs" />
+    <Compile Include="Pos\Models\CustomerOrder.cs" />
+    <Compile Include="Pos\Models\DiscountClone.cs" />
+    <Compile Include="Pos\Models\DiscountType.cs" />
+    <Compile Include="Pos\Models\Enterprise.cs" />
+    <Compile Include="Pos\Models\HouseAccountGroup.cs" />
+    <Compile Include="Pos\Models\Order.cs" />
+    <Compile Include="Pos\Models\OrderAssociation.cs" />
+    <Compile Include="Pos\Models\PaymentType.cs" />
+    <Compile Include="Pos\Models\Permission.cs" />
+    <Compile Include="Pos\Models\PermissionGroup.cs" />
+    <Compile Include="Pos\Models\Plugin.cs" />
+    <Compile Include="Pos\Models\PluginType.cs" />
+    <Compile Include="Pos\Models\OrderEvent.cs" />
+    <Compile Include="Pos\Models\PriceLevel.cs" />
+    <Compile Include="Pos\Models\PrintableCardData.cs" />
+    <Compile Include="Pos\Models\ProfitCenter.cs" />
+    <Compile Include="Pos\Models\Property.cs" />
+    <Compile Include="Pos\Models\ReportNoSaleNames.cs" />
+    <Compile Include="Pos\Models\Role.cs" />
+    <Compile Include="Pos\Models\Sale.cs" />
+    <Compile Include="Pos\Models\SurchargeConfigurationClone.cs" />
+    <Compile Include="Pos\Models\TaxConfigurationClone.cs" />
+    <Compile Include="Pos\Models\Tender.cs" />
+    <Compile Include="Pos\Models\TenderType.cs" />
+    <Compile Include="Pos\Models\Terminal.cs" />
+    <Compile Include="Pos\Models\TimePunchEvent.cs" />
+    <Compile Include="Pos\Models\TipEvent.cs" />
+    <Compile Include="Pos\Models\Transaction.cs" />
+    <Compile Include="Pos\Models\TransactionResponse.cs" />
+    <Compile Include="Pos\Models\TransType.cs" />
+    <Compile Include="Pos\Models\User.cs" />
+    <Compile Include="Pos\PosConfigurationUser_4_26_0.cs" />
+    <Compile Include="Pos\PosHelpers.cs" />
+    <Compile Include="Pos\PosNoSale_4_27_0.cs" />
+    <Compile Include="Pos\PosNoSale_4_29_0.cs" />
+    <Compile Include="Pos\PosReportMergeOrder_4_26_0.cs" />
+    <Compile Include="Pos\PosReportOrder_4_25_0.cs" />
+    <Compile Include="Pos\PosConstants.cs" />
+    <Compile Include="Pos\PosReportOrder_4_26_1.cs" />
+    <Compile Include="Pos\PosReportOrder_4_26_0.cs" />
+    <Compile Include="Pos\PosReportOrder_4_29_0.cs" />
+    <Compile Include="Pos\PosReportOrder_4_30_0.cs" />
+    <Compile Include="Pos\PosReportOrder_4_39_0.cs" />
+    <Compile Include="Pos\PosReportTips_4_26_0.cs" />
+    <Compile Include="Pos\PosTimePunch_4_26_0.cs" />
+    <Compile Include="TimePunchPipelineRegistration.cs" />
+    <Compile Include="UserPipelineRegistration.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TipAcceptPipeLine.cs" />
+    <Compile Include="TipCancelPipeline.cs" />
+    <Compile Include="TipClockoutPipeLine.cs" />
+    <Compile Include="TipPayoutPipeline.cs" />
+    <Compile Include="TipPipeline.cs" />
+    <Compile Include="TipPipelineRegistration.cs" />
+    <Compile Include="TipTransferPipeline.cs" />
+    <Compile Include="UserCreatedPipeline.cs" />
+    <Compile Include="UserDeletedPipeline.cs" />
+    <Compile Include="UserUpdatedPipeline.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SkyWire.Reporting.Common\SkyWire.Reporting.Common.csproj">
+      <Project>{f75cc4c1-ece1-4fd6-aa83-74e9e3b26060}</Project>
+      <Name>SkyWire.Reporting.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SkyWire.Reporting.DataAccess\SkyWire.Reporting.DataAccess.csproj">
+      <Project>{140f6094-8ac4-42e7-ae15-1fb4c1fb2816}</Project>
+      <Name>SkyWire.Reporting.DataAccess</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SkyWire.Reporting.Infrastructure\SkyWire.Reporting.Infrastructure.csproj">
+      <Project>{f9822118-0c77-4e9a-9edd-280c3d989e4e}</Project>
+      <Name>SkyWire.Reporting.Infrastructure</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SkyWire.Reporting.Models\SkyWire.Reporting.Models.csproj">
+      <Project>{daabc319-9919-4903-9522-3f54437d9f10}</Project>
+      <Name>SkyWire.Reporting.Models</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SkyWire.Reporting.Transformations\SkyWire.Reporting.Transformations.csproj">
+      <Project>{4b89cbad-f4df-4306-bc80-a87387cadc82}</Project>
+      <Name>SkyWire.Reporting.Transformations</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SkyWire.Reporting\SkyWire.Reporting.csproj">
+      <Project>{26a166a9-b215-48be-b17b-b6e7346122e8}</Project>
+      <Name>SkyWire.Reporting</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

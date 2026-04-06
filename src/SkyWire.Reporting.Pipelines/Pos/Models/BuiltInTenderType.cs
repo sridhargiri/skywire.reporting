@@ -1,0 +1,36 @@
+﻿namespace SkyWire.Reporting.Pipelines.Pos.Models
+{
+    public enum BuiltInTenderType
+    {
+        Cash = 0,
+        FreedomPay = 1,
+        LmsCityLedger = 2,
+        LmsHotelComp = 3,
+        LmsRoomCharge = 4,
+        Shift4 = 5,
+        CmsPoints = 6,
+        CmsSlip = 7,
+        CmsSelfComp = 8,
+        CmplusMember = 9,
+        CmplusGiftCard = 10,
+        CmplusPoints = 11,
+        CmsCoupon = 12,
+        AtiComp = 13,
+        AtiPoints = 14,
+        CmpComp = 15,
+        CmpPoints = 16,
+        DatacapRedeem = 17,
+        HouseAdvantagePoints = 18,
+        HouseAdvantageComps = 19,
+        TccRedeem = 20,
+        RoomKey = 21,
+        Other = 22,
+        HouseAccount = 23,
+        Void = 24,
+        GhsOffer = 25,
+        LmsGroupMaster = 26,
+        MgtVoucher = 27,
+        MgtLookup = 28,
+        HouseAdvantageCoupon = 29,
+    }
+}

@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>SkyWire.Reporting.Database</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{1ddbd6f2-e345-4bf4-b06a-73f13a722e5d}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql140DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>SkyWire.Reporting.Database</RootNamespace>
+    <AssemblyName>SkyWire.Reporting.Database</AssemblyName>
+    <ModelCollation>1033, CI</ModelCollation>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <SuppressTSqlWarnings>71502</SuppressTSqlWarnings>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="Report" />
+    <Folder Include="Report\Tables" />
+    <Folder Include="Configuration" />
+    <Folder Include="Configuration\Tables" />
+    <Folder Include="Programmability" />
+    <Folder Include="Programmability\Functions" />
+    <Folder Include="Programmability\Stored Procedures" />
+    <Folder Include="Programmability\Functions\Table-valued Functions" />
+    <Folder Include="Programmability\Functions\Scalar-valued Functions" />
+    <Folder Include="Report\Views" />
+    <Folder Include="Timezone\" />
+    <Folder Include="Timezone\Tables\" />
+    <Folder Include="Timezone\Functions\" />
+    <Folder Include="Timezone\Stored Procedures\" />
+    <Folder Include="Timezone\User Defined Types\" />
+    <Folder Include="Security\" />
+    <Folder Include="dbo" />
+    <Folder Include="dbo\Tables" />
+    <Folder Include="Staged" />
+    <Folder Include="Staged\Tables" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="Report\Tables\Orders.sql" />
+    <Build Include="Report\Tables\Checks.sql" />
+    <Build Include="Report\Tables\Sales.sql" />
+    <Build Include="Report\Tables\Discounts.sql" />
+    <Build Include="Report\Tables\Gratuities.sql" />
+    <Build Include="Report\Tables\ServiceCharges.sql" />
+    <Build Include="Report\Tables\Payments.sql" />
+    <Build Include="Report\Tables\Accounts.sql" />
+    <Build Include="Report\Tables\Taxes.sql" />
+    <Build Include="Report\Report.sql" />
+    <Build Include="Configuration\Tables\RevenueCenters.sql" />
+    <Build Include="Configuration\Configuration.sql" />
+    <Build Include="Programmability\Functions\Table-valued Functions\CalculateDatesFromDateRangeKey.sql" />
+    <Build Include="Programmability\Functions\Table-valued Functions\SplitString.sql" />
+    <Build Include="Programmability\Stored Procedures\GetReportFilterSummary.sql" />
+    <Build Include="Programmability\Stored Procedures\MasterSalesReportDiscounts.sql" />
+    <Build Include="Programmability\Stored Procedures\MasterSalesReportPaymentSummary.sql" />
+    <Build Include="Programmability\Stored Procedures\MasterSalesReportSalesByRevenueType.sql" />
+    <Build Include="Programmability\Stored Procedures\MasterSalesReportSnapshotSummary.sql" />
+    <Build Include="Programmability\Stored Procedures\MasterSalesReportTaxes.sql" />
+    <Build Include="Programmability\Stored Procedures\MasterSalesReportServiceCharges.sql" />
+    <Build Include="Programmability\Stored Procedures\MasterSalesReportVoids.sql" />
+    <Build Include="Programmability\Stored Procedures\MasterSalesReportComps.sql" />
+    <Build Include="Programmability\Functions\Scalar-valued Functions\HasValues.sql" />
+    <Build Include="Programmability\Stored Procedures\GetReportFilterUsers.sql" />
+    <Build Include="Programmability\Stored Procedures\GetReportFilterTerminals.sql" />
+    <Build Include="Programmability\Stored Procedures\GetReportFilterSites.sql" />
+    <Build Include="Programmability\Stored Procedures\GetReportFilterRevenueCenters.sql" />
+    <Build Include="Report\Views\UsersAndTerminalsForAllOrderData.sql" />
+    <Build Include="Report\Tables\PaymentAccounts.sql" />
+    <Build Include="Programmability\Stored Procedures\ClosedCheckReport.sql" />
+    <Build Include="Programmability\Stored Procedures\ClosedCheckReportPayments.sql" />
+    <Build Include="Programmability\Stored Procedures\CompReport.sql" />
+    <Build Include="Programmability\Stored Procedures\CompReportGetFilterRevenueCenters.sql" />
+    <Build Include="Programmability\Stored Procedures\CompReportGetFilterSites.sql" />
+    <Build Include="Programmability\Stored Procedures\CompReportGetFilterTerminals.sql" />
+    <Build Include="Programmability\Stored Procedures\CompReportGetFilterUsers.sql" />
+    <Build Include="Programmability\Stored Procedures\DiscountReport.sql" />
+    <Build Include="Programmability\Stored Procedures\DiscountReportGetFilterRevenueCenters.sql" />
+    <Build Include="Programmability\Stored Procedures\DiscountReportGetFilterSites.sql" />
+    <Build Include="Programmability\Stored Procedures\DiscountReportGetFilterTerminals.sql" />
+    <Build Include="Programmability\Stored Procedures\DiscountReportGetFilterUsers.sql" />
+    <Build Include="Programmability\Stored Procedures\SalesMixReport.sql" />
+    <Build Include="Programmability\Stored Procedures\TaxReport.sql" />
+    <Build Include="Programmability\Stored Procedures\VoidReport.sql" />
+    <Build Include="Programmability\Stored Procedures\VoidReportGetFilterRevenueCenters.sql" />
+    <Build Include="Programmability\Stored Procedures\VoidReportGetFilterSites.sql" />
+    <Build Include="Programmability\Stored Procedures\VoidReportGetFilterTerminals.sql" />
+    <Build Include="Programmability\Stored Procedures\VoidReportGetFilterUsers.sql" />
+    <Build Include="Timezone\Tables\Intervals.sql" />
+    <Build Include="Timezone\Tables\Links.sql" />
+    <Build Include="Timezone\Tables\VersionInfo.sql" />
+    <Build Include="Timezone\Tables\Zones.sql" />
+    <Build Include="Timezone\Functions\GetZoneId.sql" />
+    <Build Include="Timezone\Functions\GetZoneAbbreviation.sql" />
+    <Build Include="Timezone\Functions\LocalToUtc.sql" />
+    <Build Include="Timezone\Functions\UtcToLocal.sql" />
+    <Build Include="Timezone\Functions\ConvertZone.sql" />
+    <Build Include="Timezone\Functions\SwitchZone.sql" />
+    <Build Include="Timezone\Functions\GetZoneId_Inline.sql" />
+    <Build Include="Timezone\Stored Procedures\AddLink.sql" />
+    <Build Include="Timezone\Stored Procedures\AddZone.sql" />
+    <Build Include="Timezone\Stored Procedures\SetIntervals.sql" />
+    <Build Include="Timezone\Stored Procedures\SetVersion.sql" />
+    <Build Include="Timezone\User Defined Types\IntervalTable.sql" />
+    <Build Include="Security\Timezone.sql" />
+    <Build Include="Programmability\Stored Procedures\HourlySalesReport.sql" />
+    <Build Include="Programmability\Stored Procedures\MasterSalesReportSplitDetailParameters.sql" />
+    <Build Include="Report\Tables\Events.sql" />
+    <Build Include="Report\Tables\Tips.sql" />
+    <Build Include="Programmability\Stored Procedures\TipReport.sql" />
+    <Build Include="dbo\Tables\__MigrationHistory.sql" />
+    <Build Include="Programmability\Stored Procedures\TipReportFilterSites.sql" />
+    <Build Include="Programmability\Stored Procedures\TipReportFilterRevenueCenters.sql" />
+    <Build Include="Programmability\Stored Procedures\TipReportFilterUsers.sql" />
+    <Build Include="Configuration\Tables\UserRolePermissions.sql" />
+    <Build Include="Configuration\Tables\UserRoles.sql" />
+    <Build Include="Configuration\Tables\Users.sql" />
+    <Build Include="Programmability\Stored Procedures\EmployeeReport.sql" />
+    <Build Include="Programmability\Stored Procedures\EmployeeReportGetFilterUsers.sql" />
+    <Build Include="Programmability\Stored Procedures\EmployeeReportGetFilterRevenueCenters.sql" />
+    <Build Include="Programmability\Stored Procedures\EmployeeReportGetFilterSites.sql" />
+    <Build Include="Programmability\Stored Procedures\EmployeeReportEmployeeSummary.sql" />
+    <Build Include="Programmability\Stored Procedures\GetReportOrganizationData.sql" />
+    <Build Include="Programmability\Stored Procedures\EmployeeAccessReportGetFilterUsers.sql" />
+    <Build Include="Staged\Tables\OpenChecks.sql" />
+    <Build Include="Staged\Tables\OpenCheckPayments.sql" />
+    <Build Include="Staged\Tables\TimePunches.sql" />
+    <Build Include="Programmability\Stored Procedures\OpenCheckReport.sql" />
+    <Build Include="Programmability\Stored Procedures\OpenCheckReportFilterTerminals.sql" />
+    <Build Include="Programmability\Stored Procedures\OpenCheckReportFilterUsers.sql" />
+    <Build Include="Programmability\Stored Procedures\OpenCheckReportGetFilterRevenueCenters.sql" />
+    <Build Include="Programmability\Stored Procedures\OpenCheckReportGetFilterSites.sql" />
+    <Build Include="Programmability\Stored Procedures\OpenCheckReportPayments.sql" />
+    <Build Include="Programmability\Stored Procedures\TipPayoutReport.sql" />
+    <Build Include="Programmability\Stored Procedures\TipPayoutReportFilterRevenueCenters.sql" />
+    <Build Include="Programmability\Stored Procedures\TipPayoutReportFilterSites.sql" />
+    <Build Include="Programmability\Stored Procedures\TipPayoutReportFilterTerminals.sql" />
+    <Build Include="Programmability\Stored Procedures\ClockedInReport.sql" />
+    <Build Include="Programmability\Stored Procedures\TipPayoutReportFilterUsers.sql" />
+    <Build Include="Programmability\Stored Procedures\GetReportDateRangeSummary.sql" />
+    <Build Include="Programmability\Stored Procedures\TipTransferReportFilterRevenueCenters.sql" />
+    <Build Include="Programmability\Stored Procedures\TipTransferReportFilterUsers.sql" />
+    <Build Include="Programmability\Stored Procedures\TipTransferReportFilterTerminals.sql" />
+    <Build Include="Programmability\Stored Procedures\TipTransferReport.sql" />
+    <Build Include="Programmability\Stored Procedures\TipTransferTotalsReport.sql" />
+    <Build Include="Programmability\Stored Procedures\TipTransferReportFilterSites.sql" />
+    <Build Include="Programmability\Stored Procedures\GetConfigurationRevenueCenters.sql" />
+    <Build Include="Programmability\Stored Procedures\GetConfigurationSites.sql" />
+    <Build Include="Programmability\Stored Procedures\GetReportSplitDetailParameters.sql" />
+    <Build Include="Programmability\Functions\Table-valued Functions\SplitStringBy.sql" />
+    <Build Include="Report\Tables\NoSales.sql" />
+    <Build Include="Programmability\Stored Procedures\PartitionReporting.sql" />
+    <Build Include="Programmability\Functions\Table-valued Functions\GetRevenueCenters.sql" />
+    <Build Include="Programmability\Functions\Scalar-valued Functions\CheckBusinessDateKey.sql" />
+    <Build Include="Programmability\Stored Procedures\DrawerAuditReport.sql" />
+    <Build Include="Programmability\Stored Procedures\DrawerAuditReportFilterTerminals.sql" />
+    <Build Include="Programmability\Stored Procedures\DrawerAuditReportFilterUsers.sql" />
+    <Build Include="Configuration\Tables\Terminals.sql" />
+    <Build Include="Programmability\Stored Procedures\GetConfigurationUsers.sql" />
+    <Build Include="Programmability\Stored Procedures\GetConfigurationTerminals.sql" />
+    <Build Include="Report\Tables\PaymentResponses.sql" />
+    <Build Include="Report\Tables\OrderCustomers.sql" />
+    <Build Include="Report\Tables\GiftCards.sql" />
+    <Build Include="Programmability\Functions\Scalar-valued Functions\GetOrderTypeString.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <RefactorLog Include="SkyWire.Reporting.Database.refactorlog" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".dockerignore" />
+    <None Include="Dockerfile" />
+    <Build Include="Programmability\Stored Procedures\EmployeeAccessReport.sql" />
+    <Build Include="Staged\Staged.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <PostDeploy Include="Script.PostDeployment.sql" />
+  </ItemGroup>
+</Project>

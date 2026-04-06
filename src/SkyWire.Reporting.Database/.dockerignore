@@ -1,0 +1,8 @@
+.vs/
+bin/
+!bin/Debug/SkyWire.Reporting.Database.dacpac
+!bin/Release/SkyWire.Reporting.Database.dacpac
+obj/
+SkyWire.Reporting.Database.dbmdl
+SkyWire.Reporting.Database.jfm
+SkyWire.Reporting.Database.sqlproj.user
